@@ -6,6 +6,8 @@ I layer arrivano già vestiti con la legenda a colori (`_CO`) o in bianco/nero (
 
 Progetto QGis: [`GitHub_CTRN_ETRF2000U32.zip`](GitHub_CTRN_ETRF2000U32.zip)
 
+Azione già precaricata nei layer: `ctr_10000_2019` e `CTR_5000_10000_DB` con il pulsante 'Esegui azione su elemento' - 'Run feature action'
+
 ## Come funziona
 
 Al clic su un riquadro del quadro di unione l'azione legge i campi `FOGLIO`,
